@@ -1,0 +1,1 @@
+st.sidebar.markdown("# Logistic Regression Classifier")
